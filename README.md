@@ -1,32 +1,41 @@
 # XYN SPAMMER
-🚀 Key Features
+key features
 
-• Automated Message Flooding Send hundreds or thousands of messages per minute with a single slash command.
+-> automated message flooding
+send hundreds or thousands of messages per minute with a single slash command
 
-• Customizable Content & Rate – Define your own message templates (including mentions, embeds, attachments). – Control interval delays to evade rate limits.
+-> customizable content & rate
 
-•Multi-Intent Support Enables both Server Members Intent and Message Content Intent for full API access.
+* define your own message templates including mentions embeds attachments
+* control interval delays to help avoid rate limits
 
-• Easy Configuration All settings (token, target IDs, message lists, delays) stored in a simple config.json.
+-> multi-intent support
+supports both server members intent and message content intent for full api access
 
-• Graceful Shutdown Stops spamming immediately on command or error, ensuring your token remains intact.
+-> easy configuration
+all settings like token target ids message lists and delays are stored in a simple config.json
 
-⚙️ Prerequisites
+-> graceful shutdown
+stop spamming instantly on command or error so your token stays safe
 
-Python 3.10+ Download and install from the official site: https://www.python.org/downloads/
+⚙️ prerequisites
 
-Discord Applaction & Bot Token
+python 3.10+
+download -> https://www.python.org/downloads/
 
-• Go to the Discord Developer Portal. .https://discord.com/developers/applications/
+discord application & bot token
 
-• Create a new application → Bot → Copy Token.
+-> go to the discord developer portal
+https://discord.com/developers/applications/
 
-• Under Privileged Gateway Intents, toggle on:
+-> create a new application -> bot -> copy token
 
-• Server Members Intent
+-> under privileged gateway intents enable
 
-• Message Content Intent
+* server members intent
+* message content intent
 
-add to apps not server it will not work in a server
+-> add to apps not server or it wont work in a server
 
-Made by zqsoc github: https://github.com/zqsocket/XYN-discord-spammer/
+made by zqsoc
+github -> [click here](https://github.com/zqsoc/XYN-Discord-Spammer/)
