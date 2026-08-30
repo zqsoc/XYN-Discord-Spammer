@@ -1,8 +1,8 @@
 # XYN Discord Bot
 
-This bot lets you repeat a message in Discord quickly.
+This is a spam bot works in DMs Group's and servers!
 
-It is made for testing and for fun. Only use it on servers where you have permission.
+Use at your own risk i do not take part in anything you do..
 
 ---
 
